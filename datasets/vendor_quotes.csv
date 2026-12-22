@@ -1,0 +1,31 @@
+quote_id,vendor,item,unit_price,quantity,region,quote_date,contact
+Q-001,Harbour Hardware,Steel Beam A36,"1,204.50",12,East,2025-03-04,Lim Wei
+Q-002,Harbour Hardware,Steel Beam A36,1204.50,12,East,04/03/2025,Lim Wei
+Q-003,Meridian Supply,Steel Beam A36,1188.00,,East,2025-03-05,Priya N.
+Q-004,Meridian Supply,Cement Bag 50kg,18.90,240,West,2025-03-05,Priya N.
+Q-005,Orchard Traders,Cement Bag 50kg,17.75,240,West,2025-03-06,
+Q-006,Orchard Traders,Cement Bag 50kg,17.75,240,west,2025-03-06,Adil H
+Q-007,Harbour Hardware,Glass Panel 2m,315.00,18,East,2025-03-08,Meera S
+Q-008,Harbour Hardware,Glass Panel 2m,315.00,18,East,2025-03-08,Meera S
+Q-009,Meridian Supply,Glass Panel 2m,309.99,20,West,2025-03-09,John T.
+Q-010,Orchard Traders,Plywood 18mm,42.10,150,,2025-03-10,Sofia R
+Q-011,Orchard Traders,Plywood 18mm,42.10,150,Central,2025-03-10,Sofia R
+Q-012,Meridian Supply,Plywood 18mm,44.95,120,Central,11-03-2025,David K
+Q-013,Harbour Hardware,Rebar 12mm,9.60,600,East,2025-03-12,Lim Wei
+Q-014,Harbour Hardware,Rebar 12mm,9.60,600,East,2025-03-12,Lim Wei
+Q-015,Orchard Traders,Rebar 12mm,9.45,640,Central,2025-03-13,Ahmed Z
+Q-016,Meridian Supply,Rebar 12mm,N/A,600,West,2025-03-13,Priya N.
+Q-017,Orchard Traders,Paint Bucket 20L,86.00,35,West,2025-03-15,Sofia R
+Q-018,Meridian Supply,Paint Bucket 20L,84.25,40,West,2025-03-16,John T.
+Q-019,Harbour Hardware,Paint Bucket 20L,88.10,-5,East,2025-03-16,Meera S
+Q-020,Orchard Traders,Roof Tile Clay,4.85,1800,Central,2025-03-18,Ahmed Z
+Q-021,Orchard Traders,Roof Tile Clay,4.85,1800,Central,2025-03-18,Ahmed Z
+Q-022,Meridian Supply,Roof Tile Clay,5.10,1750,West,2025-03-19,David K
+Q-023,Harbour Hardware,Roof Tile Clay,4.65,1900,East,2025-03-19,Lim Wei
+Q-024,Orchard Traders,Door Frame Oak,214.00,16,Central,2025-03-21,
+Q-025,Meridian Supply,Door Frame Oak,209.50,16,Central,2025-03-22,David K
+Q-026,Harbour Hardware,Door Frame Oak,218.75,14,East,22/03/2025,Meera S
+Q-027,Orchard Traders,Window Frame Alu,132.40,52,West,2025-03-24,Sofia R
+Q-028,Meridian Supply,Window Frame Alu,129.99,55,West,2025-03-25,John T.
+Q-029,Harbour Hardware,Window Frame Alu,131.10,50,East,2025-03-25,Lim Wei
+Q-030,Orchard Traders,Steel Beam A36,1199.00,10,West,2025-03-27,Sofia R

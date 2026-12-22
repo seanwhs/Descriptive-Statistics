@@ -1,0 +1,86 @@
+name: Deploy Learning Hub to GitHub Pages
+
+# Deploys the static learning hub in /website.
+#
+# Works in BOTH layouts without any path edits:
+#   1. This monorepo (website/ subfolder).
+#   2. A repository that contains ONLY the contents of website/ (files at root).
+#
+# The base path is injected from the repository name, so the site works at
+# https://<user>.github.io/<repo-name>/ — no hard-coded paths anywhere.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          # Point the npm cache at the folder that contains package-lock.json:
+          # monorepo -> website/ ; standalone -> repository root.
+          cache-dependency-path: |
+            ${{ hashFiles('website/package-lock.json') && 'website/package-lock.json' || 'package-lock.json' }}
+
+      - name: Decide website directory (monorepo vs standalone)
+        id: webdir
+        shell: bash
+        run: |
+          if [ -f "website/package.json" ]; then
+            echo "dir=website" >> "$GITHUB_OUTPUT"
+          else
+            echo "dir=." >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install dependencies (npm ci, deterministic)
+        run: npm ci
+        working-directory: ${{ steps.webdir.outputs.dir }}
+
+      - name: Build with injected base path
+        env:
+          # /<repo-name>/ — GitHub Pages serves project sites under this prefix.
+          VITE_BASE: /${{ github.event.repository.name }}/
+        run: npm run build
+        working-directory: ${{ steps.webdir.outputs.dir }}
+
+      - name: SPA fallback (copy index.html to 404.html)
+        run: cp dist/index.html dist/404.html
+        working-directory: ${{ steps.webdir.outputs.dir }}
+
+      - name: Disable Jekyll processing (files like 404.html and folders with underscores)
+        run: touch dist/.nojekyll
+        working-directory: ${{ steps.webdir.outputs.dir }}
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ steps.webdir.outputs.dir }}/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

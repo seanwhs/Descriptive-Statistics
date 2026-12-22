@@ -1,0 +1,208 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 45 33% 97%;
+    --foreground: 210 30% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 210 30% 12%;
+    --primary: 173 72% 30%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 45 25% 90%;
+    --secondary-foreground: 210 30% 12%;
+    --muted: 45 20% 92%;
+    --muted-foreground: 210 12% 42%;
+    --accent: 16 100% 61%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 40 15% 85%;
+    --input: 40 15% 82%;
+    --ring: 173 72% 30%;
+    --radius: 0.6rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+/* ---------- reading typography for the markdown renderer ---------- */
+.prose-suite {
+  @apply font-serif text-[1.035rem] leading-[1.85] text-foreground/90;
+}
+.prose-suite > p {
+  @apply my-5;
+}
+.prose-suite h1 {
+  @apply font-sans text-3xl font-bold text-primary mt-10 mb-5 tracking-tight;
+}
+.prose-suite h2 {
+  @apply font-sans text-2xl font-bold text-primary mt-9 mb-4 tracking-tight;
+}
+.prose-suite h3 {
+  @apply font-sans text-xl font-semibold text-primary mt-7 mb-3;
+}
+.prose-suite strong {
+  @apply font-semibold text-foreground;
+}
+.prose-suite a {
+  @apply text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary;
+}
+.prose-suite ul {
+  @apply my-4 list-disc pl-6 space-y-1.5;
+}
+.prose-suite ol {
+  @apply my-4 list-decimal pl-6 space-y-1.5;
+}
+.prose-suite code {
+  @apply font-mono text-[0.86em] bg-secondary px-1.5 py-0.5 rounded-md text-primary-dark;
+}
+.prose-suite .code-dark code {
+  @apply bg-transparent p-0 text-inherit;
+}
+.text-primary-dark {
+  color: hsl(173 72% 24%);
+}
+
+/* ---------- callout boxes ---------- */
+.callout {
+  @apply my-6 rounded-lg border-l-4 px-5 py-4 font-sans text-[0.95rem] leading-relaxed;
+}
+.callout .callout-label {
+  @apply block font-bold text-sm tracking-wide mb-1.5 uppercase;
+}
+.callout-key {
+  @apply border-primary bg-primary/5;
+}
+.callout-key .callout-label {
+  @apply text-primary;
+}
+.callout-pitfall {
+  @apply border-accent bg-accent/5;
+}
+.callout-pitfall .callout-label {
+  @apply text-accent;
+}
+.callout-jargon {
+  @apply border-[#4A7FA5] bg-[#4A7FA5]/5;
+}
+.callout-jargon .callout-label {
+  @apply text-[#2F5F80];
+}
+.callout-try {
+  @apply border-[#7BA68A] bg-[#7BA68A]/5;
+}
+.callout-try .callout-label {
+  @apply text-[#4E7A5C];
+}
+.callout-deep {
+  @apply border-[#C49B72] bg-[#C49B72]/5;
+}
+.callout-deep .callout-label {
+  @apply text-[#8A6B42];
+}
+.callout-generic {
+  @apply border-muted-foreground/40 bg-muted;
+}
+.callout-generic .callout-label {
+  @apply text-muted-foreground;
+}
+
+/* ---------- formula blocks ---------- */
+.formula-block {
+  @apply my-6 text-center font-serif text-lg italic text-foreground/90 bg-secondary/60 border border-border rounded-lg px-6 py-4 overflow-x-auto;
+}
+
+/* ---------- mermaid blocks render as diagrams-in-waiting ---------- */
+.mermaid-block {
+  @apply my-6 rounded-lg bg-secondary/60 border border-border px-4 py-3 font-mono text-xs text-muted-foreground overflow-x-auto whitespace-pre;
+}
+
+/* ---------- tables ---------- */
+.prose-suite table {
+  @apply my-6 w-full text-sm font-sans border-collapse;
+}
+.prose-suite thead th {
+  @apply bg-primary text-primary-foreground text-left px-3 py-2 font-semibold first:rounded-tl-md last:rounded-tr-md;
+}
+.prose-suite tbody td {
+  @apply border-b border-border px-3 py-2 align-top;
+}
+.prose-suite tbody tr:nth-child(even) {
+  @apply bg-secondary/40;
+}
+
+/* ---------- figures ---------- */
+.prose-suite img {
+  @apply mx-auto my-6 rounded-lg border border-border shadow-sm max-w-full h-auto;
+}
+
+/* ---------- highlight.js theme (matches the suite palette) ---------- */
+.hljs {
+  color: #d7dee6;
+  background: transparent;
+}
+.hljs-comment,
+.hljs-quote {
+  color: #7d8b99;
+  font-style: italic;
+}
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-built_in {
+  color: #7fd4c7;
+}
+.hljs-string,
+.hljs-attr {
+  color: #ffb394;
+}
+.hljs-number,
+.hljs-literal {
+  color: #f2c98a;
+}
+.hljs-title,
+.hljs-name,
+.hljs-function .hljs-title,
+.hljs-title.function_ {
+  color: #a8d0f0;
+  font-weight: 600;
+}
+.hljs-type,
+.hljs-class .hljs-title {
+  color: #c8b7e0;
+}
+.hljs-meta,
+.hljs-tag {
+  color: #9aa8b5;
+}
+
+/* code block chrome */
+.code-shell {
+  @apply my-6 rounded-lg overflow-hidden border border-[#2A3540] bg-[#1B232B];
+}
+.code-shell .code-lang {
+  @apply flex items-center justify-between px-4 py-2 bg-[#222C36] text-[#8FA3B5] font-sans text-[11px] font-semibold tracking-widest uppercase;
+}
+.code-shell pre {
+  @apply px-4 py-3.5 overflow-x-auto text-[13px] leading-[1.65] font-mono;
+}
+
+/* thin scrollbars for readers */
+.thin-scroll::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+.thin-scroll::-webkit-scrollbar-thumb {
+  @apply bg-muted-foreground/30 rounded-full;
+}

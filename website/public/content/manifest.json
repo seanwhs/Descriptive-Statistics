@@ -1,0 +1,442 @@
+{
+ "generatedBy": "scripts/build_manifest.py",
+ "books": [
+  {
+   "id": "main-book",
+   "title": "Descriptive Statistics for Data Science & Business",
+   "subtitle": "See clearly. Summarise honestly. Decide confidently \u2014 from your very first dataset.",
+   "draftEdition": true,
+   "author": "Sean Wong",
+   "pdf": "books/main-book.pdf",
+   "chapters": [
+    {
+     "slug": "ch-00",
+     "title": "Before You Begin \u2014 How to Read This Book",
+     "file": "books/main-book/ch-00.md"
+    },
+    {
+     "slug": "ch-01",
+     "title": "Chapter 1 \u2014 Thinking Like a Statistician: Population, Sample, Parameter, Statistic",
+     "file": "books/main-book/ch-01.md"
+    },
+    {
+     "slug": "ch-02",
+     "title": "Chapter 2 \u2014 What Kind of Data Is This? Types, Levels of Measurement, and Why They Rule Everything",
+     "file": "books/main-book/ch-02.md"
+    },
+    {
+     "slug": "ch-03",
+     "title": "Chapter 3 \u2014 First Pictures of Data: Frequency Tables, Bar Charts, Pie Charts and Pareto",
+     "file": "books/main-book/ch-03.md"
+    },
+    {
+     "slug": "ch-04",
+     "title": "Chapter 4 \u2014 Histograms, Bins, and the Shape of Numerical Data",
+     "file": "books/main-book/ch-04.md"
+    },
+    {
+     "slug": "ch-05",
+     "title": "Chapter 5 \u2014 Comparing Groups: Cross Tables, Side-by-Side Charts and Scatter Plots",
+     "file": "books/main-book/ch-05.md"
+    },
+    {
+     "slug": "ch-06",
+     "title": "Chapter 6 \u2014 The Centre: Mean, Median, Mode and Their Cousins",
+     "file": "books/main-book/ch-06.md"
+    },
+    {
+     "slug": "ch-07",
+     "title": "Chapter 7 \u2014 The Spread: Range, Quartiles, IQR, Variance and Standard Deviation",
+     "file": "books/main-book/ch-07.md"
+    },
+    {
+     "slug": "ch-08",
+     "title": "Chapter 8 \u2014 The Shape: Skewness, Kurtosis, and Reading a Distribution Like a Story",
+     "file": "books/main-book/ch-08.md"
+    },
+    {
+     "slug": "ch-09",
+     "title": "Chapter 9 \u2014 Standard Scores, Percentiles and the Normal Lens",
+     "file": "books/main-book/ch-09.md"
+    },
+    {
+     "slug": "ch-10",
+     "title": "Chapter 10 \u2014 Outliers: Finding Them, Explaining Them, Deciding What to Do",
+     "file": "books/main-book/ch-10.md"
+    },
+    {
+     "slug": "ch-11",
+     "title": "Chapter 11 \u2014 Together: Covariance and Correlation (and Why Correlation Is Not Causation)",
+     "file": "books/main-book/ch-11.md"
+    },
+    {
+     "slug": "ch-12",
+     "title": "Chapter 12 \u2014 Loading, Inspecting and Cleaning Data",
+     "file": "books/main-book/ch-12.md"
+    },
+    {
+     "slug": "ch-13",
+     "title": "Chapter 13 \u2014 The Complete Descriptive Analysis: From Raw File to Decision",
+     "file": "books/main-book/ch-13.md"
+    }
+   ]
+  },
+  {
+   "id": "companion-workbook",
+   "title": "The Companion Workbook for Descriptive Statistics",
+   "subtitle": "Hands-on labs, debugging challenges and worked answer keys.",
+   "draftEdition": true,
+   "author": "Sean Wong",
+   "pdf": "books/companion-workbook.pdf",
+   "chapters": [
+    {
+     "slug": "lab-00",
+     "title": "Lab 0 \u2014 Orientation and Workspace Setup",
+     "file": "books/companion-workbook/lab-00.md"
+    },
+    {
+     "slug": "lab-01",
+     "title": "Lab 1 \u2014 First Contact: Loading, Classifying and Describing",
+     "file": "books/companion-workbook/lab-01.md"
+    },
+    {
+     "slug": "lab-02",
+     "title": "Lab 2 \u2014 Frequency Tables and the Three Categorical Charts",
+     "file": "books/companion-workbook/lab-02.md"
+    },
+    {
+     "slug": "lab-03",
+     "title": "Lab 3 \u2014 Central Tendency Under Pressure",
+     "file": "books/companion-workbook/lab-03.md"
+    },
+    {
+     "slug": "lab-04",
+     "title": "Lab 4 \u2014 Data Cleaning: The Inspection Ritual and the Cleaning Funnel",
+     "file": "books/companion-workbook/lab-04.md"
+    },
+    {
+     "slug": "lab-05",
+     "title": "Lab 5 \u2014 Dispersion and Shape: Measuring the Wobble",
+     "file": "books/companion-workbook/lab-05.md"
+    },
+    {
+     "slug": "lab-06",
+     "title": "Lab 6 \u2014 Percentiles, Z-Scores and the Outlier Court",
+     "file": "books/companion-workbook/lab-06.md"
+    },
+    {
+     "slug": "lab-07",
+     "title": "Lab 7 \u2014 Relationships: Covariance, Correlation and the Comparison Toolkit",
+     "file": "books/companion-workbook/lab-07.md"
+    },
+    {
+     "slug": "lab-08",
+     "title": "Lab 8 \u2014 Capstone: A Complete Descriptive Analysis of 979 Films",
+     "file": "books/companion-workbook/lab-08.md"
+    }
+   ]
+  }
+ ],
+ "tutorials": [
+  {
+   "slug": "part-00-introduction",
+   "title": "Part 0 \u2014 Introduction, Architecture and Roadmap",
+   "file": "tutorials/part-00-introduction.md",
+   "status": "Status: Completed [\u2014] | Active: [Part 0] | Next: [Part 1]",
+   "order": 0
+  },
+  {
+   "slug": "part-01-project-setup",
+   "title": "Part 1 \u2014 Project Setup: Typed Config, Structured Logging, Fail-Loud Validation",
+   "file": "tutorials/part-01-project-setup.md",
+   "status": "Status: Completed [Part 0] | Active: [Part 1] | Next: [Part 2]",
+   "order": 1
+  },
+  {
+   "slug": "part-02-core-statistics-engine",
+   "title": "Part 2 \u2014 The Core Statistics Engine: Every Formula, From Scratch, Proven",
+   "file": "tutorials/part-02-core-statistics-engine.md",
+   "status": "Status: Completed [Part 0\u20131] | Active: [Part 2] | Next: [Part 3]",
+   "order": 2
+  },
+  {
+   "slug": "part-03-data-loading-and-cleaning",
+   "title": "Part 3 \u2014 Data Loading and Cleaning: Honest CSV Ingestion",
+   "file": "tutorials/part-03-data-loading-and-cleaning.md",
+   "status": "Status: Completed [Part 0\u20132] | Active: [Part 3] | Next: [Part 4]",
+   "order": 3
+  },
+  {
+   "slug": "part-04-frequencies-outliers-and-reports",
+   "title": "Part 4 \u2014 Frequencies, Outlier Evidence, Correlations and Reports",
+   "file": "tutorials/part-04-frequencies-outliers-and-reports.md",
+   "status": "Status: Completed [Part 0\u20133] | Active: [Part 4] | Next: [Part 5]",
+   "order": 4
+  },
+  {
+   "slug": "part-05-command-line-interface",
+   "title": "Part 5 \u2014 The Command Line: Subcommands, Exit Codes, Clean Streams",
+   "file": "tutorials/part-05-command-line-interface.md",
+   "status": "Status: Completed [Part 0\u20134] | Active: [Part 5] | Next: [Part 6]",
+   "order": 5
+  },
+  {
+   "slug": "part-06-testing-and-quality",
+   "title": "Part 6 \u2014 Testing and Quality: 55 Checks, Ruff Clean, mypy --strict",
+   "file": "tutorials/part-06-testing-and-quality.md",
+   "status": "Status: Completed [Part 0\u20135] | Active: [Part 6] | Next: [Part 7]",
+   "order": 6
+  },
+  {
+   "slug": "part-07-packaging-and-release",
+   "title": "Part 7 \u2014 Packaging and Release: From Folder to Installable Tool",
+   "file": "tutorials/part-07-packaging-and-release.md",
+   "status": "Status: Completed [Part 0\u20136] | Active: [Part 7] | Next: [Series complete]",
+   "order": 7
+  }
+ ],
+ "library": [
+  {
+   "id": "comic-cartoon-correlation-causation",
+   "kind": "comic",
+   "title": "Correlation Causation",
+   "description": "Suite cartoon \u2014 a mental model drawn to remember.",
+   "file": "comics/cartoon-correlation-causation.png",
+   "mime": "image/png",
+   "size": 42475,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "comic-cartoon-goldilocks-bins",
+   "kind": "comic",
+   "title": "Goldilocks Bins",
+   "description": "Suite cartoon \u2014 a mental model drawn to remember.",
+   "file": "comics/cartoon-goldilocks-bins.png",
+   "mime": "image/png",
+   "size": 43629,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "comic-cartoon-mean-seesaw",
+   "kind": "comic",
+   "title": "Mean Seesaw",
+   "description": "Suite cartoon \u2014 a mental model drawn to remember.",
+   "file": "comics/cartoon-mean-seesaw.png",
+   "mime": "image/png",
+   "size": 44110,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "comic-cartoon-median-ferry",
+   "kind": "comic",
+   "title": "Median Ferry",
+   "description": "Suite cartoon \u2014 a mental model drawn to remember.",
+   "file": "comics/cartoon-median-ferry.png",
+   "mime": "image/png",
+   "size": 35188,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "comic-cartoon-outlier-party",
+   "kind": "comic",
+   "title": "Outlier Party",
+   "description": "Suite cartoon \u2014 a mental model drawn to remember.",
+   "file": "comics/cartoon-outlier-party.png",
+   "mime": "image/png",
+   "size": 56129,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "comic-cartoon-sd-leash",
+   "kind": "comic",
+   "title": "Sd Leash",
+   "description": "Suite cartoon \u2014 a mental model drawn to remember.",
+   "file": "comics/cartoon-sd-leash.png",
+   "mime": "image/png",
+   "size": 47281,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "video-mean-vs-median-lesson",
+   "kind": "video",
+   "title": "Mean Vs Median Lesson",
+   "description": "Seeded sample lesson video \u2014 the mean vs median story, animated.",
+   "file": "videos/mean-vs-median-lesson.mp4",
+   "mime": "video/mp4",
+   "size": 74150,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "doc-dataset-imdb_1000",
+   "kind": "doc",
+   "title": "Dataset: imdb_1000.csv",
+   "description": "CSV dataset of the learning suite (real_estate is sample data, seed 42; imdb_1000 is real data).",
+   "file": "datasets/imdb_1000.csv",
+   "mime": "text/csv",
+   "size": 91499,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "doc-dataset-real_estate",
+   "kind": "doc",
+   "title": "Dataset: real_estate.csv",
+   "description": "CSV dataset of the learning suite (real_estate is sample data, seed 42; imdb_1000 is real data).",
+   "file": "datasets/real_estate.csv",
+   "mime": "text/csv",
+   "size": 37640,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "doc-dataset-vendor_quotes",
+   "kind": "doc",
+   "title": "Dataset: vendor_quotes.csv",
+   "description": "CSV dataset of the learning suite (real_estate is sample data, seed 42; imdb_1000 is real data).",
+   "file": "datasets/vendor_quotes.csv",
+   "mime": "text/csv",
+   "size": 2202,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "comic-fig-fig-boxplot-anatomy",
+   "kind": "comic",
+   "title": "Boxplot Anatomy",
+   "description": "Suite figure \u2014 diagrams and charts from the books, viewable standalone.",
+   "file": "figures/fig-boxplot-anatomy.png",
+   "mime": "image/png",
+   "size": 85213,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "comic-fig-fig-capstone-dashboard",
+   "kind": "comic",
+   "title": "Capstone Dashboard",
+   "description": "Suite figure \u2014 diagrams and charts from the books, viewable standalone.",
+   "file": "figures/fig-capstone-dashboard.png",
+   "mime": "image/png",
+   "size": 225880,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "comic-fig-fig-chart-chooser",
+   "kind": "comic",
+   "title": "Chart Chooser",
+   "description": "Suite figure \u2014 diagrams and charts from the books, viewable standalone.",
+   "file": "figures/fig-chart-chooser.png",
+   "mime": "image/png",
+   "size": 141324,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "comic-fig-fig-cleaning-before-after",
+   "kind": "comic",
+   "title": "Cleaning Before After",
+   "description": "Suite figure \u2014 diagrams and charts from the books, viewable standalone.",
+   "file": "figures/fig-cleaning-before-after.png",
+   "mime": "image/png",
+   "size": 140191,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "comic-fig-fig-correlation-panels",
+   "kind": "comic",
+   "title": "Correlation Panels",
+   "description": "Suite figure \u2014 diagrams and charts from the books, viewable standalone.",
+   "file": "figures/fig-correlation-panels.png",
+   "mime": "image/png",
+   "size": 116964,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "comic-fig-fig-country-charts",
+   "kind": "comic",
+   "title": "Country Charts",
+   "description": "Suite figure \u2014 diagrams and charts from the books, viewable standalone.",
+   "file": "figures/fig-country-charts.png",
+   "mime": "image/png",
+   "size": 123321,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "comic-fig-fig-data-types",
+   "kind": "comic",
+   "title": "Data Types",
+   "description": "Suite figure \u2014 diagrams and charts from the books, viewable standalone.",
+   "file": "figures/fig-data-types.png",
+   "mime": "image/png",
+   "size": 120169,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "comic-fig-fig-deviations",
+   "kind": "comic",
+   "title": "Deviations",
+   "description": "Suite figure \u2014 diagrams and charts from the books, viewable standalone.",
+   "file": "figures/fig-deviations.png",
+   "mime": "image/png",
+   "size": 53406,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "comic-fig-fig-empirical-rule",
+   "kind": "comic",
+   "title": "Empirical Rule",
+   "description": "Suite figure \u2014 diagrams and charts from the books, viewable standalone.",
+   "file": "figures/fig-empirical-rule.png",
+   "mime": "image/png",
+   "size": 117179,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "comic-fig-fig-histogram-bins",
+   "kind": "comic",
+   "title": "Histogram Bins",
+   "description": "Suite figure \u2014 diagrams and charts from the books, viewable standalone.",
+   "file": "figures/fig-histogram-bins.png",
+   "mime": "image/png",
+   "size": 100913,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "comic-fig-fig-measurement-ladder",
+   "kind": "comic",
+   "title": "Measurement Ladder",
+   "description": "Suite figure \u2014 diagrams and charts from the books, viewable standalone.",
+   "file": "figures/fig-measurement-ladder.png",
+   "mime": "image/png",
+   "size": 102880,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  },
+  {
+   "id": "comic-fig-fig-outlier-fences",
+   "kind": "comic",
+   "title": "Outlier Fences",
+   "description": "Suite figure \u2014 diagrams and charts from the books, viewable standalone.",
+   "file": "figures/fig-outlier-fences.png",
+   "mime": "image/png",
+   "size": 87108,
+   "addedAt": "2026-12-22",
+   "origin": "seeded"
+  }
+ ]
+}

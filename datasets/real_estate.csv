@@ -1,0 +1,268 @@
+sale_id,property_ref,building,property_type,city,zip_code,area_sqft,lot_size_sqft,bedrooms,bathrooms,building_year,renovated,price_usd,status,sale_month,year_of_sale,sale_channel,customer_id,buyer_age,gender,country,purpose,mortgage,agent_rating,satisfaction
+1,CA-1001,11,Single Family,Sacramento,95833,1541,7377,2,1,1996,No,264129,Sold,3,2017,In-Person,CID-6574,25,M,USA,Primary Residence,Yes,3.5,4
+2,CA-1002,3,Single Family,San Diego,92103,1921,6046,3,2,1970,No,483229,Sold,12,2016,In-Person,CID-5741,45,M,RUS,Investment,No,3.0,2
+3,CA-1003,50,Townhouse,San Jose,95112,2149,7490,3,2,1999,No,579043,Sold,8,2016,In-Person,CID-4752,41,F,IND,Investment,No,3.5,3
+4,CA-1004,9,Townhouse,Fresno,93720,1652,9251,3,2,1961,No,220219,Pending,2,2018,In-Person,CID-2489,54,M,USA,Investment,Yes,3.5,3
+5,CA-1005,47,Townhouse,Fresno,93711,1471,6663,2,1,1973,No,204522,Sold,9,2015,In-Person,CID-9201,55,M,USA,Primary Residence,Yes,3.5,4
+6,CA-1006,37,Single Family,Fresno,93650,1156,6094,2,1,1991,Yes,175020,Withdrawn,8,2015,In-Person,CID-2403,46,F,USA,Vacation,No,4.0,5
+7,CA-1007,38,Townhouse,Sacramento,95818,1135,6532,2,1,1968,No,170484,Pending,9,2017,In-Person,CID-1117,36,M,USA,Primary Residence,Yes,3.5,4
+8,CA-1008,7,Condominium,San Diego,92101,1275,3041,2,1,1993,No,228948,Sold,3,2018,In-Person,CID-7596,36,F,USA,Primary Residence,No,3.0,1
+9,CA-1009,4,Townhouse,Sacramento,95818,1433,5541,2,1,1998,No,236972,Sold,1,2016,Online Offer,CID-7209,56,M,RUS,Primary Residence,Yes,2.5,3
+10,CA-1010,62,Single Family,San Diego,92101,1316,6264,2,1,2007,No,313248,Sold,7,2015,In-Person,CID-4044,42,M,USA,Primary Residence,Yes,4.5,4
+11,CA-1011,30,Single Family,San Diego,92101,2162,12391,4,2,1986,Yes,573144,Sold,12,2017,In-Person,CID-2200,40,F,USA,Primary Residence,Yes,3.5,4
+12,CA-1012,10,Single Family,Los Angeles,90034,1389,2384,2,1,1984,Yes,369843,Sold,9,2015,In-Person,CID-5616,47,M,USA,Investment,Yes,5.0,5
+13,CA-1013,45,Condominium,Sacramento,95818,1266,3309,2,1,2018,Yes,167059,Sold,1,2017,In-Person,CID-1590,62,F,USA,Investment,No,5.0,5
+14,CA-1014,11,Condominium,Fresno,93704,1477,4162,2,1,2017,No,187724,Sold,9,2017,In-Person,CID-7755,24,M,RUS,Vacation,No,4.5,4
+15,CA-1015,33,Condominium,San Diego,92115,2018,10134,3,1,2014,No,353745,Sold,4,2018,Online Offer,CID-9785,47,M,USA,Primary Residence,Yes,3.5,3
+16,CA-1016,35,Single Family,Los Angeles,90026,2085,8487,3,2,1975,Yes,578172,Sold,8,2018,In-Person,CID-6967,36,F,USA,Primary Residence,Yes,5.0,5
+17,CA-1017,14,Multi-Family,Los Angeles,90046,2621,11667,4,2,2007,No,839336,Sold,7,2017,In-Person,CID-6279,36,M,USA,Primary Residence,Yes,3.5,4
+18,CA-1018,40,Single Family,Los Angeles,90012,1400,7763,2,1,1978,Yes,440065,Sold,2,2017,Online Offer,CID-8461,48,F,USA,Investment,Yes,5.0,5
+19,CA-1019,34,Condominium,Los Angeles,90034,1176,4320,2,1,1990,No,249139,Sold,10,2016,In-Person,CID-8251,47,F,USA,Vacation,Yes,3.0,3
+20,CA-1020,35,Condominium,Sacramento,95814,1738,6813,3,2,2005,No,223411,Sold,10,2017,In-Person,CID-3267,43,M,USA,Primary Residence,Yes,4.0,4
+21,CA-1021,35,Single Family,San Diego,92103,1455,4813,2,1,1985,No,366805,Sold,11,2015,Online Offer,CID-8999,41,F,UK,Investment,No,4.0,3
+22,CA-1022,21,Single Family,San Diego,92103,1315,5949,2,1,2004,No,316338,Sold,11,2015,In-Person,CID-8449,43,M,USA,Primary Residence,No,4.5,5
+23,CA-1023,8,Townhouse,Los Angeles,90026,1430,7474,2,1,1993,No,348769,Withdrawn,3,2017,In-Person,CID-8619,45,F,USA,Investment,No,4.0,4
+24,CA-1024,45,Townhouse,Sacramento,95825,1249,6045,2,1,2010,No,198055,Sold,7,2017,Online Offer,CID-2983,40,F,AUS,Primary Residence,Yes,4.5,4
+25,CA-1025,31,Condominium,Fresno,93720,1187,5273,2,1,1989,No,134889,Sold,12,2018,In-Person,CID-8136,50,F,UK,Vacation,Yes,3.0,3
+26,CA-1026,18,Condominium,Fresno,93650,1573,8964,2,1,1971,No,181554,Sold,1,2017,Online Offer,CID-9464,27,F,USA,Investment,Yes,5.0,4
+27,CA-1027,20,Single Family,San Jose,95126,2023,9887,3,2,1978,No,543547,Sold,5,2017,In-Person,CID-4777,36,M,USA,Vacation,No,3.5,3
+28,CA-1028,4,Single Family,San Diego,92104,1262,6191,2,1,2005,No,277637,Withdrawn,12,2017,Online Offer,CID-3068,43,F,USA,Primary Residence,Yes,4.0,4
+29,CA-1029,51,Condominium,Sacramento,95818,1471,4364,2,1,1990,Yes,243538,Sold,2,2018,In-Person,CID-9561,47,M,USA,Vacation,Yes,4.0,4
+30,CA-1030,3,Townhouse,Los Angeles,90026,1428,4816,2,1,1967,Yes,378665,Sold,4,2017,In-Person,CID-5720,40,F,USA,Primary Residence,Yes,4.0,4
+31,CA-1031,45,Condominium,Sacramento,95825,1627,9192,2,1,1973,No,204282,Sold,8,2017,Online Offer,CID-7594,43,F,USA,Investment,No,4.0,4
+32,CA-1032,12,Single Family,San Jose,95134,1715,2715,3,2,1999,No,493356,Withdrawn,12,2015,In-Person,CID-9056,46,F,USA,Investment,Yes,3.0,2
+33,CA-1033,13,Single Family,San Jose,95126,1634,3073,2,1,1974,No,491351,Sold,6,2015,In-Person,CID-9167,29,F,USA,Vacation,No,5.0,4
+34,CA-1034,42,Condominium,Sacramento,95818,1341,7599,2,1,1986,No,208449,Sold,9,2017,In-Person,CID-9165,62,F,USA,Primary Residence,No,5.0,5
+35,CA-1035,43,Single Family,San Jose,95134,1963,7105,3,2,1981,Yes,606994,Sold,11,2016,In-Person,CID-3434,44,M,USA,Investment,Yes,3.5,4
+36,CA-1036,32,Single Family,Los Angeles,90012,1317,4129,2,1,2012,No,381826,Sold,1,2018,Online Offer,CID-3068,41,M,RUS,Primary Residence,Yes,5.0,3
+37,CA-1037,56,Condominium,Los Angeles,90012,1640,5743,3,2,1970,Yes,395074,Sold,4,2017,Online Offer,CID-2121,29,M,RUS,Primary Residence,Yes,3.0,3
+38,CA-1038,51,Condominium,San Diego,92103,1550,2814,2,1,1962,No,299592,Sold,11,2017,In-Person,CID-3785,37,M,USA,Primary Residence,Yes,3.5,3
+39,CA-1039,13,Condominium,San Diego,92115,1495,5515,2,1,1993,No,322610,Sold,11,2018,In-Person,CID-8916,48,F,USA,Investment,Yes,4.5,4
+40,CA-1040,13,Single Family,San Diego,92104,1594,7358,2,1,2018,No,397257,Pending,11,2015,Online Offer,CID-3240,42,M,AUS,Investment,Yes,4.0,3
+41,CA-1041,19,Townhouse,Sacramento,95825,1862,6382,3,2,1990,Yes,294942,Sold,3,2016,Online Offer,CID-2886,49,F,USA,Primary Residence,No,3.5,5
+42,CA-1042,7,Single Family,Los Angeles,90026,1946,8778,3,2,1975,No,568170,Sold,1,2018,In-Person,CID-8724,30,F,USA,Investment,No,4.5,3
+43,CA-1043,35,Townhouse,San Diego,92115,2260,5465,4,2,2007,No,428837,Sold,1,2016,In-Person,CID-3531,47,F,USA,Primary Residence,Yes,4.0,5
+44,CA-1044,55,Condominium,San Jose,95134,2386,13647,4,2,1982,No,546359,Sold,2,2017,Online Offer,CID-2501,53,M,IND,Primary Residence,Yes,4.0,4
+45,CA-1045,52,Condominium,Sacramento,95818,1785,8959,3,2,2006,Yes,275916,Sold,7,2017,Online Offer,CID-2801,44,M,USA,Primary Residence,No,5.0,5
+46,CA-1046,30,Single Family,Sacramento,95814,1485,3269,2,1,1989,No,227767,Sold,6,2017,In-Person,CID-1996,39,F,AUS,Primary Residence,No,4.5,4
+47,CA-1047,56,Townhouse,San Jose,95120,1667,7796,3,2,2003,Yes,429431,Sold,5,2017,In-Person,CID-8046,38,F,UK,Primary Residence,Yes,5.0,5
+48,CA-1048,36,Single Family,Los Angeles,90034,1538,5096,2,1,1976,No,408309,Sold,1,2018,Online Offer,CID-3002,32,F,USA,Investment,No,3.5,3
+49,CA-1049,53,Townhouse,Los Angeles,90012,2295,12881,4,2,1987,Yes,632148,Sold,8,2016,In-Person,CID-5381,58,F,UK,Primary Residence,No,5.0,5
+50,CA-1050,10,Single Family,San Diego,92103,1605,3304,2,1,1952,Yes,422443,Sold,5,2017,In-Person,CID-1815,24,F,USA,Primary Residence,No,3.0,3
+51,CA-1051,8,Single Family,Sacramento,95814,1936,6647,3,2,1991,No,327636,Sold,7,2018,In-Person,CID-9149,47,F,USA,Vacation,No,5.0,5
+52,CA-1052,62,Single Family,Fresno,93711,1476,5462,2,1,1977,No,248030,Sold,6,2015,In-Person,CID-3815,51,F,USA,Primary Residence,Yes,4.0,5
+53,CA-1053,10,Condominium,Fresno,93650,1358,5174,2,1,1985,Yes,176118,Sold,7,2016,In-Person,CID-3902,43,M,USA,Primary Residence,Yes,3.5,4
+54,CA-1054,29,Condominium,San Jose,95112,1667,6777,3,2,2001,No,321685,Sold,3,2017,In-Person,CID-1932,24,F,USA,Primary Residence,Yes,3.5,3
+55,CA-1055,16,Single Family,Los Angeles,90046,1175,3723,2,1,2017,Yes,329586,Pending,4,2017,In-Person,CID-8199,44,F,AUS,Primary Residence,No,4.0,4
+56,CA-1056,38,Condominium,Los Angeles,90026,919,2924,1,1,1990,No,214559,Sold,2,2017,In-Person,CID-6731,47,F,UK,Investment,No,4.5,4
+57,CA-1057,5,Condominium,Los Angeles,90034,1845,8598,3,1,1968,Yes,404434,Sold,8,2016,In-Person,CID-2657,35,F,USA,Vacation,No,4.5,5
+58,CA-1058,15,Condominium,Los Angeles,90026,2080,9245,3,2,2000,No,432704,Sold,9,2016,In-Person,CID-6070,38,F,UK,Vacation,No,4.0,3
+59,CA-1059,55,Townhouse,San Jose,95112,2078,9392,3,2,1963,No,552618,Sold,12,2018,Online Offer,CID-5670,43,F,USA,Investment,No,3.5,4
+60,CA-1060,42,Single Family,San Diego,92104,1653,8633,3,1,2010,No,441762,Pending,1,2018,In-Person,CID-3392,24,F,IND,Primary Residence,Yes,5.0,4
+61,CA-1061,8,Single Family,San Diego,92115,2590,5279,4,3,1989,Yes,697866,Sold,7,2016,Online Offer,CID-9782,36,F,USA,Primary Residence,Yes,4.0,5
+62,CA-1062,24,Single Family,San Diego,92104,1534,5176,2,1,1972,Yes,368879,Sold,1,2017,In-Person,CID-1266,50,F,IND,Primary Residence,Yes,3.0,4
+63,CA-1063,51,Single Family,Los Angeles,90026,1293,2426,2,1,1991,No,340950,Sold,10,2016,Online Offer,CID-1686,54,F,USA,Investment,No,4.0,4
+64,CA-1064,45,Single Family,Los Angeles,90046,1396,4994,2,1,1993,No,371177,Sold,4,2017,Online Offer,CID-7018,63,F,USA,Primary Residence,No,4.0,4
+65,CA-1065,51,Single Family,San Jose,95112,2608,4598,4,3,2000,No,692594,Sold,4,2017,In-Person,CID-2229,26,F,USA,Investment,Yes,4.5,5
+66,CA-1066,49,Single Family,Sacramento,95814,1754,3746,3,1,1990,No,296769,Sold,10,2017,In-Person,CID-3255,31,F,USA,Primary Residence,Yes,4.5,4
+67,CA-1067,6,Single Family,Los Angeles,90034,1854,3563,3,2,1974,No,513216,Sold,9,2017,In-Person,CID-6692,29,M,USA,Primary Residence,Yes,3.5,4
+68,CA-1068,57,Condominium,Sacramento,95814,1536,3263,2,1,2014,No,215758,Sold,10,2017,In-Person,CID-2077,51,F,USA,Primary Residence,Yes,4.5,4
+69,CA-1069,20,Multi-Family,Los Angeles,90026,2047,10108,3,2,2018,No,750200,Sold,2,2017,Online Offer,CID-3653,28,M,USA,Primary Residence,No,4.0,4
+70,CA-1070,61,Condominium,Los Angeles,90034,1328,5224,2,1,1973,Yes,274841,Sold,3,2016,In-Person,CID-4453,39,M,USA,Vacation,Yes,4.0,4
+71,CA-1071,23,Single Family,Fresno,93720,1909,8179,3,2,2009,No,277716,Sold,6,2017,Online Offer,CID-3142,48,F,USA,Primary Residence,No,4.5,4
+72,CA-1072,33,Single Family,Fresno,93720,1413,2774,2,1,2018,Yes,259814,Pending,3,2018,Online Offer,CID-9171,50,F,USA,Primary Residence,Yes,4.0,4
+73,CA-1073,24,Single Family,Fresno,93711,1332,4666,2,1,1986,Yes,206294,Sold,4,2018,In-Person,CID-2204,46,F,USA,Primary Residence,Yes,4.5,5
+74,CA-1074,30,Single Family,Los Angeles,90026,1915,8171,3,2,1997,Yes,595475,Withdrawn,10,2017,In-Person,CID-9446,48,F,USA,Primary Residence,Yes,3.5,5
+75,CA-1075,17,Multi-Family,San Diego,92103,1536,6506,2,1,1974,No,444354,Sold,6,2017,In-Person,CID-1841,39,F,USA,Vacation,No,4.5,4
+76,CA-1076,47,Single Family,Sacramento,95814,1954,10296,3,1,1974,No,404838,Sold,6,2015,In-Person,CID-3262,47,F,USA,Primary Residence,Yes,3.0,3
+77,CA-1077,23,Condominium,Los Angeles,90034,1664,6510,3,2,2008,No,327401,Sold,3,2018,In-Person,CID-5715,34,M,USA,Primary Residence,Yes,4.0,4
+78,CA-1078,58,Condominium,San Diego,92103,2022,5506,3,2,1976,No,375394,Sold,10,2017,In-Person,CID-4814,44,M,USA,Primary Residence,No,4.0,4
+79,CA-1079,60,Single Family,San Diego,92101,1884,9317,3,1,1953,No,449221,Pending,6,2018,In-Person,CID-3868,51,M,AUS,Primary Residence,Yes,4.0,3
+80,CA-1080,8,Townhouse,Los Angeles,90034,1073,5807,1,1,1985,Yes,265457,Pending,4,2017,Online Offer,CID-3662,56,M,USA,Vacation,No,3.5,4
+81,CA-1081,20,Condominium,Sacramento,95814,1576,7095,2,1,1972,No,199757,Sold,2,2017,In-Person,CID-5285,44,F,USA,Primary Residence,Yes,4.5,4
+82,CA-1082,59,Condominium,Sacramento,95833,1521,5645,2,1,1952,No,203964,Pending,5,2017,In-Person,CID-9806,47,M,USA,Primary Residence,No,3.5,4
+83,CA-1083,6,Townhouse,Fresno,93720,2342,9697,4,3,1970,No,303544,Pending,1,2016,In-Person,CID-1911,27,F,USA,Primary Residence,Yes,4.0,4
+84,CA-1084,27,Single Family,Los Angeles,90026,1690,5960,3,2,2012,No,415578,Sold,1,2016,In-Person,CID-3218,54,F,IND,Vacation,Yes,4.0,4
+85,CA-1085,44,Multi-Family,Fresno,93720,1891,11283,3,2,2016,No,300767,Sold,8,2016,In-Person,CID-9715,47,M,UK,Primary Residence,Yes,4.5,5
+86,CA-1086,29,Single Family,Los Angeles,90026,1689,3828,3,2,1993,No,516816,Sold,3,2015,In-Person,CID-9843,45,M,USA,Investment,No,4.0,4
+87,CA-1087,44,Townhouse,San Diego,92115,1227,3350,2,1,1989,No,252023,Sold,3,2017,Online Offer,CID-9120,55,F,USA,Primary Residence,Yes,4.0,4
+88,CA-1088,9,Single Family,San Diego,92115,1876,7152,3,2,1980,No,465680,Sold,11,2017,In-Person,CID-4978,48,M,UK,Vacation,No,5.0,5
+89,CA-1089,60,Single Family,San Diego,92103,1288,4001,2,1,1993,No,315173,Sold,11,2015,In-Person,CID-2922,43,M,USA,Investment,Yes,3.0,3
+90,CA-1090,27,Condominium,Fresno,93650,1953,4884,3,2,1990,Yes,214461,Sold,6,2017,In-Person,CID-4625,45,F,IND,Primary Residence,No,4.5,5
+91,CA-1091,59,Single Family,Fresno,93650,1805,8505,3,2,1995,No,282251,Sold,4,2017,Online Offer,CID-9584,57,F,USA,Investment,Yes,4.0,4
+92,CA-1092,33,Townhouse,San Diego,92115,2038,10751,3,2,1971,No,492621,Sold,8,2018,In-Person,CID-3937,42,M,USA,Primary Residence,No,3.5,3
+93,CA-1093,4,Single Family,San Diego,92101,1459,5575,2,1,1989,No,393166,Sold,12,2017,In-Person,CID-3807,33,M,RUS,Investment,Yes,3.0,2
+94,CA-1094,2,Townhouse,San Diego,92103,1866,11001,3,2,2005,No,433074,Pending,4,2018,Online Offer,CID-3362,38,M,USA,Primary Residence,Yes,4.5,5
+95,CA-1095,39,Condominium,Fresno,93720,1649,3540,3,2,1999,No,178227,Sold,10,2016,Online Offer,CID-6347,58,F,USA,Primary Residence,Yes,4.5,4
+96,CA-1096,49,Single Family,San Diego,92104,1587,7044,2,1,1976,No,412546,Sold,5,2016,Online Offer,CID-2674,25,F,USA,Primary Residence,Yes,4.5,4
+97,CA-1097,18,Single Family,San Diego,92104,1646,5393,3,1,1986,No,424509,Sold,1,2018,In-Person,CID-5397,45,M,IND,Primary Residence,Yes,3.0,3
+98,CA-1098,28,Single Family,Los Angeles,90026,1648,5978,3,1,1981,Yes,483296,Sold,6,2017,In-Person,CID-5922,57,F,USA,Investment,Yes,4.5,4
+99,CA-1099,47,Multi-Family,Los Angeles,90046,1458,8510,2,1,1984,No,541369,Sold,4,2017,In-Person,CID-4434,44,M,USA,Vacation,Yes,3.5,3
+100,CA-1100,35,Single Family,Los Angeles,90012,2570,13004,4,2,1987,No,689019,Sold,10,2018,In-Person,CID-6890,35,M,USA,Primary Residence,Yes,5.0,4
+101,CA-1101,24,Townhouse,Sacramento,95833,2601,4949,4,2,1985,No,388658,Sold,12,2018,In-Person,CID-8586,43,F,USA,Investment,No,4.0,4
+102,CA-1102,5,Condominium,Fresno,93711,1720,2602,3,1,1979,No,206012,Pending,4,2016,In-Person,CID-1732,40,M,USA,Primary Residence,Yes,4.0,3
+103,CA-1103,25,Single Family,Fresno,93650,2500,11287,4,2,2003,No,372215,Sold,12,2018,In-Person,CID-4519,36,M,USA,Primary Residence,Yes,4.5,5
+104,CA-1104,6,Condominium,San Diego,92103,1443,5057,2,1,2012,No,251622,Sold,7,2018,In-Person,CID-6131,39,M,USA,Investment,No,4.0,5
+105,CA-1105,62,Single Family,San Diego,92115,1164,4364,2,1,2001,No,306809,Sold,7,2016,In-Person,CID-7703,48,F,USA,Primary Residence,Yes,4.5,5
+106,CA-1106,24,Single Family,Sacramento,95814,2210,3934,4,2,2014,No,383226,Sold,10,2016,In-Person,CID-8231,50,M,USA,Primary Residence,Yes,4.0,5
+107,CA-1107,37,Multi-Family,Los Angeles,90034,1968,11801,3,2,1972,No,735677,Withdrawn,3,2017,Online Offer,CID-9720,33,M,USA,Investment,No,3.0,3
+108,CA-1108,49,Condominium,San Diego,92115,1373,3749,2,1,1962,No,297492,Sold,11,2018,Online Offer,CID-9019,40,M,USA,Investment,Yes,4.0,3
+109,CA-1109,51,Condominium,San Diego,92115,1857,3244,3,2,1993,No,336304,Sold,6,2017,In-Person,CID-4568,24,M,USA,Vacation,No,3.5,3
+110,CA-1110,28,Townhouse,San Jose,95120,1714,4635,3,2,1959,Yes,496230,Pending,1,2015,In-Person,CID-3161,26,M,USA,Vacation,Yes,2.0,3
+111,CA-1111,8,Single Family,San Jose,95134,1352,2405,2,1,1987,No,379493,Sold,5,2017,In-Person,CID-3165,48,F,USA,Primary Residence,Yes,4.5,5
+112,CA-1112,44,Single Family,Los Angeles,90046,1357,3767,2,1,1991,No,401393,Sold,7,2016,In-Person,CID-4559,30,M,USA,Investment,No,4.5,5
+113,CA-1113,58,Single Family,San Diego,92103,2169,6868,4,3,1987,Yes,602917,Sold,10,2017,Online Offer,CID-9108,51,F,USA,Primary Residence,No,3.5,4
+114,CA-1114,3,Single Family,Los Angeles,90012,1819,9982,3,1,1996,No,487973,Sold,5,2018,Online Offer,CID-7520,51,M,IND,Investment,Yes,4.5,5
+115,CA-1115,16,Condominium,Los Angeles,90012,1721,7965,3,1,1968,Yes,382742,Sold,12,2017,In-Person,CID-5005,35,M,USA,Investment,Yes,5.0,4
+116,CA-1116,47,Single Family,San Diego,92101,1644,4640,3,2,2007,No,448655,Sold,6,2016,In-Person,CID-1480,53,F,RUS,Primary Residence,Yes,4.0,3
+117,CA-1117,31,Single Family,Los Angeles,90034,1740,10240,3,2,1970,Yes,510790,Pending,5,2016,In-Person,CID-7274,53,M,USA,Primary Residence,Yes,4.5,5
+118,CA-1118,56,Single Family,San Jose,95126,2565,11327,4,2,1981,Yes,833374,Sold,2,2017,In-Person,CID-6090,37,F,USA,Primary Residence,Yes,3.0,4
+119,CA-1119,48,Condominium,Los Angeles,90034,1780,7590,3,2,1974,No,364516,Sold,3,2017,Online Offer,CID-2703,55,M,USA,Primary Residence,Yes,4.0,4
+120,CA-1120,37,Multi-Family,San Diego,92101,788,4628,1,1,1974,Yes,264008,Sold,9,2018,In-Person,CID-8126,44,M,USA,Primary Residence,Yes,4.0,4
+121,CA-1121,30,Single Family,Sacramento,95825,1014,5739,1,1,1998,No,165674,Sold,2,2017,Online Offer,CID-2964,46,F,USA,Primary Residence,Yes,4.0,4
+122,CA-1122,16,Townhouse,San Diego,92101,1339,5590,2,1,1972,No,315526,Withdrawn,6,2018,In-Person,CID-8570,55,F,IND,Primary Residence,Yes,3.0,3
+123,CA-1123,11,Townhouse,San Diego,92115,1971,4555,3,2,1975,Yes,388076,Sold,1,2016,In-Person,CID-7471,51,F,AUS,Investment,Yes,3.5,5
+124,CA-1124,16,Single Family,Los Angeles,90012,1647,9187,3,2,1996,No,482619,Sold,6,2017,Online Offer,CID-7266,54,F,USA,Primary Residence,Yes,3.5,2
+125,CA-1125,59,Single Family,Fresno,93650,1776,9942,3,2,1982,Yes,288492,Sold,1,2017,Online Offer,CID-4594,24,M,IND,Primary Residence,Yes,4.0,4
+126,CA-1126,35,Multi-Family,Sacramento,95825,897,5347,1,1,2018,No,178679,Sold,9,2015,In-Person,CID-3876,58,M,USA,Vacation,No,4.5,3
+127,CA-1127,38,Single Family,Los Angeles,90012,1511,5774,2,1,2000,Yes,430404,Sold,1,2017,In-Person,CID-6514,40,F,USA,Primary Residence,Yes,3.5,4
+128,CA-1128,50,Single Family,Los Angeles,90012,1841,10781,3,2,1966,No,515573,Sold,5,2016,Online Offer,CID-3983,34,F,USA,Primary Residence,Yes,3.0,2
+129,CA-1129,4,Multi-Family,Sacramento,95833,2542,5203,4,3,1994,Yes,700143,Pending,10,2016,In-Person,CID-8179,40,F,USA,Investment,Yes,3.5,4
+130,CA-1130,25,Multi-Family,Sacramento,95818,2290,7195,4,2,1964,Yes,441957,Sold,3,2017,In-Person,CID-2228,44,M,USA,Primary Residence,No,4.5,5
+131,CA-1131,26,Townhouse,Los Angeles,90046,1178,4974,2,1,2018,No,293974,Pending,1,2016,In-Person,CID-3516,53,M,AUS,Primary Residence,Yes,4.0,4
+132,CA-1132,3,Single Family,San Diego,92104,1883,3476,3,2,1998,No,514339,Sold,6,2018,Online Offer,CID-8204,40,F,USA,Primary Residence,Yes,4.0,4
+133,CA-1133,58,Single Family,Los Angeles,90012,1566,7611,2,1,2004,No,447087,Withdrawn,7,2017,Online Offer,CID-9226,46,M,RUS,Primary Residence,No,3.5,3
+134,CA-1134,26,Single Family,Sacramento,95825,1179,2557,2,1,1992,Yes,223775,Sold,12,2017,In-Person,CID-5525,43,M,USA,Vacation,No,4.5,5
+135,CA-1135,18,Townhouse,Los Angeles,90046,2000,3835,3,1,1970,No,467871,Sold,7,2016,In-Person,CID-3356,38,F,USA,Primary Residence,Yes,5.0,5
+136,CA-1136,48,Condominium,Sacramento,95833,1617,8801,2,1,1988,Yes,219722,Sold,10,2017,In-Person,CID-6257,43,F,USA,Investment,Yes,4.5,5
+137,CA-1137,3,Single Family,San Diego,92115,1840,4365,3,2,1989,No,404821,Sold,1,2016,Online Offer,CID-1828,26,M,USA,Primary Residence,No,4.5,4
+138,CA-1138,2,Condominium,San Jose,95134,1060,3946,1,1,1996,Yes,266707,Sold,12,2016,In-Person,CID-1813,44,M,USA,Investment,Yes,4.0,4
+139,CA-1139,23,Condominium,San Diego,92115,2043,5388,3,2,2018,No,407604,Sold,8,2016,In-Person,CID-5128,50,M,USA,Vacation,No,4.0,3
+140,CA-1140,58,Single Family,San Diego,92104,1755,7175,3,1,1998,No,503511,Sold,4,2017,In-Person,CID-4086,37,F,IND,Investment,No,4.0,5
+141,CA-1141,61,Townhouse,San Diego,92104,2287,10150,4,3,1986,No,454049,Sold,5,2018,Online Offer,CID-9311,24,M,USA,Investment,No,3.0,2
+142,CA-1142,30,Single Family,Los Angeles,90012,1967,5412,3,2,1976,No,536778,Pending,8,2017,In-Person,CID-8709,28,F,RUS,Primary Residence,No,3.5,4
+143,CA-1143,41,Condominium,San Diego,92103,1862,6651,3,2,2009,No,393084,Sold,2,2016,In-Person,CID-6134,29,M,USA,Primary Residence,No,4.5,5
+144,CA-1144,54,Single Family,Sacramento,95818,1202,2615,2,1,1971,No,209771,Sold,5,2018,Online Offer,CID-1293,37,F,USA,Primary Residence,Yes,4.5,4
+145,CA-1145,11,Condominium,Sacramento,95833,1262,3765,2,1,1974,Yes,193364,Sold,12,2017,In-Person,CID-1313,28,F,USA,Primary Residence,No,4.0,3
+146,CA-1146,17,Condominium,San Diego,92115,1791,5527,3,2,1992,Yes,386969,Sold,8,2015,In-Person,CID-3508,36,F,RUS,Primary Residence,Yes,4.0,4
+147,CA-1147,36,Condominium,San Diego,92115,1249,2328,2,1,1972,No,223047,Pending,4,2016,Online Offer,CID-4402,26,M,RUS,Vacation,Yes,4.0,4
+148,CA-1148,21,Single Family,Sacramento,95833,1817,10479,3,2,1996,Yes,328904,Sold,12,2018,In-Person,CID-2898,24,F,USA,Primary Residence,Yes,4.0,5
+149,CA-1149,47,Condominium,San Diego,92101,1852,5638,3,2,1965,Yes,343562,Sold,2,2016,In-Person,CID-3611,24,M,USA,Primary Residence,No,4.5,5
+150,CA-1150,34,Townhouse,San Diego,92103,1693,5782,3,2,1998,No,331626,Pending,6,2016,In-Person,CID-6542,27,M,USA,Primary Residence,Yes,5.0,5
+151,CA-1151,33,Condominium,Los Angeles,90026,1860,8821,3,2,1978,Yes,385284,Sold,1,2015,Online Offer,CID-7203,29,F,USA,Investment,Yes,4.0,4
+152,CA-1152,36,Single Family,Los Angeles,90026,1591,5506,2,1,2002,No,467231,Sold,5,2016,In-Person,CID-8474,50,M,RUS,Investment,No,3.0,2
+153,CA-1153,32,Single Family,San Jose,95120,1385,4834,2,1,1976,No,373732,Sold,2,2016,In-Person,CID-7704,52,M,UK,Primary Residence,Yes,4.0,5
+154,CA-1154,60,Condominium,San Diego,92115,1596,7971,2,1,2013,Yes,281780,Sold,10,2016,In-Person,CID-8912,54,M,IND,Primary Residence,Yes,4.0,4
+155,CA-1155,56,Townhouse,San Jose,95126,1111,4653,1,1,2004,No,263957,Sold,4,2017,Online Offer,CID-4560,53,F,USA,Investment,No,4.0,4
+156,CA-1156,35,Condominium,San Diego,92104,1524,6847,2,1,2016,No,322909,Sold,9,2017,Online Offer,CID-7920,38,M,USA,Vacation,No,3.5,2
+157,CA-1157,33,Condominium,Fresno,93711,1863,9037,3,1,1988,No,227655,Sold,3,2017,In-Person,CID-1769,34,M,USA,Primary Residence,Yes,4.5,4
+158,CA-1158,12,Single Family,San Jose,95120,1468,2142,2,1,1977,No,433340,Sold,10,2017,In-Person,CID-9418,24,M,UK,Vacation,Yes,4.5,5
+159,CA-1159,62,Single Family,San Diego,92103,1535,3285,2,1,2010,No,386335,Sold,8,2017,Online Offer,CID-9529,27,F,UK,Primary Residence,Yes,3.0,3
+160,CA-1160,40,Single Family,San Diego,92103,1605,2925,2,1,1970,Yes,412378,Sold,12,2018,Online Offer,CID-1653,51,M,USA,Investment,Yes,5.0,5
+161,CA-1161,41,Single Family,Sacramento,95818,1566,4229,2,1,1998,No,256082,Sold,4,2015,In-Person,CID-7950,40,F,IND,Investment,No,4.5,4
+162,CA-1162,28,Single Family,Fresno,93711,2020,10417,3,1,1982,No,336660,Sold,1,2016,Online Offer,CID-1276,44,M,USA,Primary Residence,Yes,3.5,4
+163,CA-1163,51,Single Family,Los Angeles,90034,1543,4217,2,1,1980,No,409270,Sold,6,2015,In-Person,CID-1182,49,M,USA,Vacation,Yes,4.5,4
+164,CA-1164,60,Condominium,Los Angeles,90046,1860,10706,3,2,1957,No,422960,Sold,3,2016,In-Person,CID-2198,36,M,USA,Primary Residence,No,5.0,4
+165,CA-1165,46,Single Family,San Diego,92115,1707,3396,3,2,2010,No,455576,Sold,4,2018,In-Person,CID-5533,39,M,UK,Vacation,Yes,3.5,3
+166,CA-1166,53,Single Family,Fresno,93720,1682,4718,3,2,2018,No,221656,Pending,11,2016,In-Person,CID-4485,28,M,USA,Investment,No,4.5,4
+167,CA-1167,61,Condominium,San Jose,95120,1641,5058,3,2,1994,Yes,341925,Sold,5,2016,In-Person,CID-8921,30,M,USA,Primary Residence,Yes,3.0,3
+168,CA-1168,38,Single Family,San Jose,95120,1955,5114,3,2,1994,No,489499,Sold,11,2018,In-Person,CID-7171,39,M,USA,Vacation,No,4.0,5
+169,CA-1169,39,Single Family,Sacramento,95814,2444,9230,4,2,2008,No,409971,Pending,10,2018,Online Offer,CID-4773,64,F,USA,Primary Residence,Yes,4.0,4
+170,CA-1170,37,Single Family,Los Angeles,90012,1097,3953,1,1,1999,No,286096,Sold,2,2016,In-Person,CID-5644,46,M,USA,Primary Residence,No,3.5,3
+171,CA-1171,44,Single Family,San Jose,95134,1855,6707,3,2,1983,No,546338,Sold,3,2017,Online Offer,CID-3450,55,F,USA,Primary Residence,Yes,3.5,2
+172,CA-1172,52,Single Family,Sacramento,95833,2511,13653,4,2,1985,No,484191,Pending,11,2015,Online Offer,CID-7246,50,M,USA,Primary Residence,Yes,3.5,3
+173,CA-1173,10,Townhouse,Los Angeles,90046,1808,4647,3,2,1997,No,432433,Sold,3,2017,Online Offer,CID-5155,45,F,USA,Investment,No,3.5,3
+174,CA-1174,29,Condominium,San Diego,92103,1831,10916,3,2,2005,No,326098,Sold,4,2018,In-Person,CID-2642,37,F,UK,Investment,No,3.5,2
+175,CA-1175,19,Single Family,San Diego,92101,1501,6914,2,1,2014,Yes,464584,Sold,6,2016,In-Person,CID-3871,49,F,USA,Investment,No,4.5,4
+176,CA-1176,26,Single Family,Sacramento,95818,1238,6311,2,1,2005,Yes,211789,Sold,9,2016,In-Person,CID-9482,34,M,IND,Primary Residence,Yes,3.5,4
+177,CA-1177,17,Condominium,San Diego,92104,2443,11580,4,2,1977,No,464655,Sold,6,2017,In-Person,CID-8254,48,F,USA,Primary Residence,Yes,4.0,5
+178,CA-1178,45,Condominium,San Jose,95126,2617,15235,4,2,2004,No,581637,Sold,5,2016,Online Offer,CID-5067,40,F,UK,Investment,Yes,3.5,4
+179,CA-1179,59,Single Family,San Diego,92101,1983,7834,3,2,1986,No,524413,Sold,6,2017,In-Person,CID-9071,39,F,USA,Primary Residence,Yes,3.0,3
+180,CA-1180,61,Townhouse,Sacramento,95814,1748,6325,3,2,1997,No,312549,Pending,3,2018,Online Offer,CID-9232,39,F,USA,Investment,Yes,3.5,3
+181,CA-1181,45,Townhouse,Los Angeles,90034,2083,4069,3,2,1990,No,512697,Sold,4,2016,In-Person,CID-6981,41,F,USA,Investment,Yes,5.0,4
+182,CA-1182,41,Single Family,Fresno,93711,1496,6057,2,1,1991,Yes,233400,Sold,3,2018,Online Offer,CID-8972,50,M,USA,Primary Residence,Yes,5.0,5
+183,CA-1183,42,Condominium,Los Angeles,90026,1794,8210,3,1,1998,No,355511,Sold,4,2017,In-Person,CID-5663,24,F,USA,Primary Residence,Yes,3.5,3
+184,CA-1184,46,Condominium,Los Angeles,90034,1689,9276,3,2,1977,Yes,373654,Sold,5,2017,In-Person,CID-7479,37,F,AUS,Primary Residence,Yes,3.5,5
+185,CA-1185,49,Single Family,San Diego,92101,2132,8740,3,2,1981,Yes,584876,Sold,12,2017,Online Offer,CID-2702,47,F,USA,Investment,No,4.0,5
+186,CA-1186,9,Single Family,San Diego,92103,2864,8085,5,3,1993,Yes,749864,Sold,1,2015,In-Person,CID-8480,37,M,RUS,Primary Residence,No,5.0,5
+187,CA-1187,49,Condominium,Sacramento,95833,1809,7854,3,2,1978,No,265785,Sold,5,2017,In-Person,CID-5908,55,M,USA,Primary Residence,Yes,4.0,4
+188,CA-1188,18,Single Family,San Diego,92104,1553,2225,2,1,1972,No,362593,Sold,10,2018,In-Person,CID-9715,37,F,USA,Primary Residence,No,3.5,3
+189,CA-1189,14,Single Family,Fresno,93711,2024,5529,3,2,1980,No,289623,Sold,3,2015,Online Offer,CID-7885,71,F,USA,Primary Residence,Yes,4.5,4
+190,CA-1190,16,Townhouse,Los Angeles,90012,2026,10697,3,2,1992,Yes,526042,Sold,11,2017,In-Person,CID-4263,37,F,USA,Vacation,No,3.0,5
+191,CA-1191,18,Townhouse,Los Angeles,90012,2686,9602,5,3,1985,No,698956,Sold,4,2016,In-Person,CID-7484,49,M,USA,Primary Residence,Yes,5.0,5
+192,CA-1192,49,Single Family,Fresno,93711,1680,5222,3,1,2000,Yes,287664,Pending,1,2015,In-Person,CID-8187,50,M,UK,Primary Residence,Yes,5.0,5
+193,CA-1193,35,Single Family,Sacramento,95825,1454,3712,2,1,1985,No,230541,Sold,7,2016,In-Person,CID-8439,24,M,RUS,Primary Residence,Yes,4.5,3
+194,CA-1194,43,Condominium,San Diego,92101,1626,2416,2,1,2000,No,320396,Sold,3,2018,Online Offer,CID-1717,59,M,USA,Primary Residence,Yes,4.0,4
+195,CA-1195,24,Single Family,Fresno,93720,2052,7454,3,1,1961,No,287199,Sold,1,2017,In-Person,CID-7046,41,M,USA,Vacation,No,4.0,3
+196,CA-1196,7,Single Family,Fresno,93711,1888,9020,3,2,1995,Yes,303734,Sold,7,2017,In-Person,CID-8515,55,M,USA,Investment,Yes,4.0,4
+197,CA-1197,24,Single Family,Sacramento,95833,1786,7902,3,2,1958,No,281172,Sold,11,2017,In-Person,CID-8331,28,F,USA,Primary Residence,Yes,3.0,2
+198,CA-1198,3,Single Family,San Jose,95134,1345,1983,2,1,1982,No,468305,Sold,1,2017,Online Offer,CID-6827,43,M,USA,Primary Residence,Yes,4.5,4
+199,CA-1199,6,Single Family,San Diego,92101,2092,5394,3,2,1971,Yes,536561,Sold,10,2017,In-Person,CID-6478,49,M,AUS,Primary Residence,Yes,3.0,3
+200,CA-1200,26,Townhouse,Los Angeles,90046,1355,7318,2,1,1968,No,324744,Sold,1,2018,In-Person,CID-9269,41,F,USA,Primary Residence,Yes,4.5,5
+201,CA-1201,5,Single Family,San Diego,92104,1952,5751,3,2,1990,Yes,472418,Sold,10,2018,In-Person,CID-8046,51,F,USA,Primary Residence,Yes,4.5,5
+202,CA-1202,48,Multi-Family,Los Angeles,90012,1645,4730,3,2,1978,Yes,539987,Sold,8,2018,In-Person,CID-4982,72,M,USA,Investment,Yes,4.0,4
+203,CA-1203,45,Multi-Family,San Jose,95126,1317,1981,2,1,1979,No,451685,Sold,8,2018,Online Offer,CID-1869,36,F,AUS,Primary Residence,Yes,3.0,3
+204,CA-1204,60,Multi-Family,Los Angeles,90034,1621,4450,2,1,1995,No,590691,Sold,6,2017,In-Person,CID-6465,40,F,USA,Vacation,No,4.0,4
+205,CA-1205,44,Condominium,Los Angeles,90026,1590,9510,2,1,1990,Yes,371170,Sold,12,2015,Online Offer,CID-7837,43,F,USA,Investment,No,4.5,4
+206,CA-1206,47,Single Family,San Diego,92101,1494,3512,2,1,1959,No,392032,Sold,5,2016,Online Offer,CID-4016,24,M,USA,Primary Residence,Yes,4.5,5
+207,CA-1207,2,Townhouse,Los Angeles,90034,2478,13501,4,2,1975,No,632668,Pending,3,2017,In-Person,CID-2302,43,M,USA,Primary Residence,Yes,4.0,3
+208,CA-1208,12,Single Family,Sacramento,95833,1723,8055,3,2,1983,No,289737,Sold,5,2015,Online Offer,CID-9027,42,M,IND,Primary Residence,Yes,4.0,4
+209,CA-1209,41,Townhouse,Sacramento,95814,2220,11034,4,3,2003,No,307285,Pending,7,2015,In-Person,CID-4110,43,M,USA,Primary Residence,No,4.0,3
+210,CA-1210,2,Single Family,San Diego,92103,1121,3948,2,1,1983,No,303357,Sold,2,2018,In-Person,CID-8433,46,F,USA,Vacation,No,3.5,4
+211,CA-1211,11,Condominium,Sacramento,95825,1399,3567,2,1,2016,No,175950,Sold,9,2016,In-Person,CID-3459,56,M,IND,Investment,Yes,4.5,4
+212,CA-1212,30,Single Family,San Diego,92115,1314,7648,2,1,1989,Yes,401801,Sold,1,2017,In-Person,CID-8239,25,F,UK,Primary Residence,Yes,4.0,5
+213,CA-1213,43,Condominium,San Diego,92103,1390,5908,2,1,1993,Yes,280927,Sold,2,2015,In-Person,CID-8460,28,F,USA,Primary Residence,No,3.5,4
+214,CA-1214,6,Single Family,Fresno,93720,895,4630,1,1,2002,No,141484,Sold,4,2017,In-Person,CID-5705,46,F,USA,Primary Residence,Yes,5.0,5
+215,CA-1215,27,Townhouse,Los Angeles,90046,1389,5926,2,1,1976,No,316690,Sold,11,2016,In-Person,CID-1745,40,F,USA,Investment,No,4.5,5
+216,CA-1216,31,Condominium,Los Angeles,90012,1469,7396,2,1,2013,No,313495,Sold,5,2017,In-Person,CID-3224,43,M,RUS,Primary Residence,No,4.5,4
+217,CA-1217,25,Condominium,Los Angeles,90026,2367,6962,4,3,1966,No,544439,Sold,7,2017,In-Person,CID-7382,33,M,UK,Primary Residence,Yes,4.0,4
+218,CA-1218,31,Single Family,San Diego,92103,2006,10724,3,2,1977,Yes,606869,Sold,3,2017,In-Person,CID-4116,53,F,UK,Investment,No,4.0,4
+219,CA-1219,3,Single Family,Los Angeles,90012,2110,6131,3,2,2018,No,657502,Withdrawn,9,2017,In-Person,CID-9529,38,F,AUS,Investment,No,3.5,4
+220,CA-1220,46,Condominium,Fresno,93711,1837,4266,3,2,2000,No,216015,Sold,4,2016,In-Person,CID-5011,25,M,USA,Primary Residence,Yes,4.0,4
+221,CA-1221,35,Single Family,San Diego,92101,2373,3875,4,2,1995,No,592405,Sold,3,2018,In-Person,CID-8629,24,M,USA,Primary Residence,No,3.5,3
+222,CA-1222,30,Single Family,Sacramento,95833,2511,4638,4,2,1966,No,447385,Pending,11,2016,In-Person,CID-1495,29,M,USA,Investment,No,4.5,3
+223,CA-1223,22,Single Family,San Diego,92103,1632,4403,2,1,1972,No,393469,Sold,4,2016,In-Person,CID-8063,45,F,USA,Investment,No,3.5,4
+224,CA-1224,53,Single Family,Fresno,93720,2182,5425,4,3,1988,Yes,376086,Sold,4,2018,In-Person,CID-6364,35,F,USA,Primary Residence,Yes,3.5,3
+225,CA-1225,4,Condominium,Los Angeles,90034,1470,5650,2,1,1981,No,307556,Sold,11,2017,Online Offer,CID-1870,37,M,USA,Investment,No,2.5,3
+226,CA-1226,5,Condominium,San Diego,92101,1615,6905,2,1,1963,No,300555,Sold,3,2016,In-Person,CID-3359,45,M,RUS,Primary Residence,No,4.0,4
+227,CA-1227,35,Single Family,Sacramento,95825,1109,3674,1,1,1996,No,173604,Sold,7,2018,In-Person,CID-1548,37,M,USA,Investment,Yes,4.5,4
+228,CA-1228,41,Condominium,San Jose,95126,1876,6781,3,2,1990,Yes,434522,Withdrawn,6,2017,In-Person,CID-1864,24,M,USA,Primary Residence,No,4.5,5
+229,CA-1229,52,Condominium,San Jose,95112,1226,6826,2,1,1983,No,289117,Sold,1,2016,Online Offer,CID-5699,41,M,USA,Primary Residence,Yes,3.0,5
+230,CA-1230,62,Single Family,Los Angeles,90026,1348,3593,2,1,2007,No,322123,Sold,5,2018,In-Person,CID-3525,27,M,USA,Primary Residence,Yes,5.0,5
+231,CA-1231,31,Condominium,Fresno,93711,1630,7235,2,1,2002,No,204301,Sold,10,2017,In-Person,CID-3378,47,F,UK,Investment,No,4.5,4
+232,CA-1232,26,Single Family,Los Angeles,90046,1160,3662,2,1,2009,No,328349,Sold,12,2017,In-Person,CID-4961,40,M,RUS,Primary Residence,Yes,5.0,5
+233,CA-1233,14,Condominium,Sacramento,95814,1445,6611,2,1,1966,No,189838,Sold,7,2016,Online Offer,CID-2965,31,F,USA,Investment,Yes,5.0,4
+234,CA-1234,5,Condominium,San Diego,92104,1410,6176,2,1,1970,Yes,301902,Sold,8,2016,Online Offer,CID-2022,46,F,USA,Vacation,No,4.0,5
+235,CA-1235,10,Single Family,Los Angeles,90012,1467,5372,2,1,1982,No,391874,Sold,3,2018,In-Person,CID-1619,56,F,USA,Primary Residence,Yes,3.5,2
+236,CA-1236,26,Single Family,Sacramento,95814,1822,10428,3,2,2003,No,343036,Sold,1,2017,Online Offer,CID-2485,26,M,USA,Primary Residence,No,3.5,4
+237,CA-1237,38,Townhouse,Los Angeles,90026,1176,5760,2,1,1997,No,309514,Sold,9,2017,Online Offer,CID-9015,34,F,USA,Investment,Yes,3.5,4
+238,CA-1238,15,Townhouse,Los Angeles,90012,1916,11187,3,2,2016,No,498329,Sold,5,2015,In-Person,CID-1604,43,M,USA,Vacation,No,3.0,3
+239,CA-1239,48,Single Family,Sacramento,95833,1824,7997,3,1,1966,No,281575,Sold,10,2016,In-Person,CID-6312,44,M,USA,Primary Residence,Yes,4.0,3
+240,CA-1240,25,Condominium,San Diego,92103,1764,10297,3,2,2018,Yes,370547,Sold,3,2018,In-Person,CID-1256,45,F,USA,Primary Residence,Yes,4.5,4
+241,CA-1241,23,Single Family,Fresno,93720,2084,5637,3,2,1996,Yes,302449,Sold,7,2017,In-Person,CID-1074,55,F,USA,Primary Residence,No,3.5,3
+242,CA-1242,19,Single Family,Los Angeles,90026,2385,14164,4,2,1969,No,639438,Sold,10,2016,Online Offer,CID-8121,36,M,USA,Primary Residence,Yes,5.0,5
+243,CA-1243,48,Condominium,San Diego,92115,2251,4232,4,2,1981,Yes,464471,Sold,11,2016,Online Offer,CID-4276,33,F,USA,Primary Residence,No,3.5,4
+244,CA-1244,30,Single Family,Los Angeles,90046,1683,9250,3,1,1997,No,431638,Sold,8,2017,Online Offer,CID-3804,45,F,USA,Investment,Yes,5.0,5
+245,CA-1245,38,Single Family,Fresno,93704,1569,7931,2,1,2009,No,219932,Sold,11,2018,In-Person,CID-3440,56,M,USA,Investment,No,4.0,4
+246,CA-1246,42,Townhouse,San Jose,95112,1664,9917,3,2,2006,No,392618,Sold,6,2016,In-Person,CID-1260,46,M,USA,Investment,No,4.5,5
+247,CA-1247,40,Single Family,Los Angeles,90026,2951,14275,5,2,1962,No,853893,Sold,8,2017,Online Offer,CID-2326,57,F,USA,Primary Residence,Yes,4.0,4
+248,CA-1248,31,Single Family,Sacramento,95818,2407,13445,4,2,1964,Yes,422239,Sold,3,2017,In-Person,CID-4693,50,F,UK,Primary Residence,No,4.0,5
+249,CA-1249,12,Townhouse,Los Angeles,90034,1723,2843,3,2,1971,No,429657,Sold,6,2017,In-Person,CID-2260,34,M,AUS,Primary Residence,No,3.0,3
+250,CA-1250,34,Single Family,San Diego,92104,1993,10811,3,2,1999,No,476035,Sold,6,2016,In-Person,CID-7745,70,M,USA,Primary Residence,Yes,4.5,3
+251,CA-1251,46,Condominium,Sacramento,95825,2123,9474,3,2,1973,No,283434,Pending,3,2017,In-Person,CID-3986,24,M,USA,Primary Residence,Yes,4.0,5
+252,CA-1252,8,Townhouse,San Jose,95112,2139,4504,3,2,2018,Yes,567184,Sold,3,2016,Online Offer,CID-7628,47,M,IND,Primary Residence,Yes,5.0,5
+253,CA-1253,40,Townhouse,San Jose,95120,1781,7796,3,2,2018,No,396676,Withdrawn,10,2016,Online Offer,CID-8306,50,F,USA,Primary Residence,Yes,4.0,4
+254,CA-1254,46,Single Family,Los Angeles,90046,1809,6913,3,2,1993,No,505535,Sold,12,2016,In-Person,CID-7056,46,F,USA,Primary Residence,Yes,3.5,3
+255,CA-1255,56,Single Family,Los Angeles,90034,1580,5450,2,1,1998,No,502558,Sold,4,2018,Online Offer,CID-2083,53,M,USA,Primary Residence,Yes,4.0,4
+256,CA-1256,1,Condominium,San Jose,95120,1848,4073,3,2,2009,No,431943,Sold,7,2017,In-Person,CID-5303,38,M,RUS,Primary Residence,Yes,4.0,4
+257,CA-1257,24,Condominium,Los Angeles,90012,1824,8140,3,2,2006,No,450310,Sold,6,2017,Online Offer,CID-5252,33,F,USA,Primary Residence,Yes,3.5,5
+258,CA-1258,21,Single Family,San Diego,92104,983,1988,1,1,1985,Yes,221653,Sold,4,2017,In-Person,CID-5932,53,F,USA,Investment,No,3.5,4
+259,CA-1259,49,Condominium,San Diego,92101,1538,4640,2,1,2000,No,314064,Sold,2,2016,In-Person,CID-7837,43,M,USA,Investment,No,4.5,4
+260,CA-1260,6,Single Family,Los Angeles,90046,1700,5215,3,2,1986,No,420660,Sold,1,2017,Online Offer,CID-2830,31,F,RUS,Primary Residence,Yes,4.5,5
+261,CA-1261,50,Townhouse,San Diego,92103,1729,3366,3,2,2014,No,399770,Sold,7,2017,In-Person,CID-9272,40,F,UK,Primary Residence,Yes,4.0,3
+262,CA-1262,54,Single Family,Sacramento,95825,1772,4249,3,2,2017,No,334388,Withdrawn,11,2016,Online Offer,CID-7219,34,M,USA,Investment,Yes,4.0,4
+263,CA-1263,28,Single Family,Los Angeles,90026,1485,4225,2,1,1971,No,404629,Sold,2,2015,In-Person,CID-2140,32,M,USA,Investment,Yes,4.5,3
+264,CA-1264,22,Townhouse,San Jose,95120,2234,3258,4,3,2018,No,527107,Sold,2,2016,In-Person,CID-7623,50,M,USA,Vacation,No,5.0,5
+265,CA-1265,2,Townhouse,San Diego,92101,1934,9055,3,2,1986,No,485063,Sold,9,2018,Online Offer,CID-1865,55,F,USA,Primary Residence,Yes,4.0,4
+266,CA-1266,3,Single Family,Fresno,93720,1823,5091,3,2,2018,No,258182,Sold,3,2018,In-Person,CID-2951,30,F,USA,Primary Residence,No,2.5,2
+267,CA-1267,4,Single Family,Los Angeles,90046,1577,2446,2,1,2000,No,413616,Sold,4,2016,In-Person,CID-5315,43,F,USA,Primary Residence,Yes,3.0,3
